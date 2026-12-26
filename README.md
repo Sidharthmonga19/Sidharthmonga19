@@ -1,35 +1,79 @@
-<h1 align="center">Hi 👋, I'm Sidharth monga</h1>
-<h3 align="center">Student at Chitkara University</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sidharthmonga19&label=Profile%20views&color=0e75b6&style=flat" alt="sidharthmonga19" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sidharthmonga19" alt="sidharthmonga19" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
-- 🔭 I’m currently working on [Elitekicks](https://github.com/Sidharthmonga19/EliteKicks19)
-
-- 🌱 I’m currently learning **Java , spring , DSA**
-
-- 👯 I’m looking to collaborate on **Findinnggggggg.....**
-
-- 💬 Ask me about **Frontend**
-
-- 📫 How to reach me **sidharthmonga1@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.leetcode.com/siddharth_monga" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="siddharth_monga" height="30" width="40" /></a>
+<p align="center">
+  <img src="./hero.svg" width="100%" alt="Sidharth Monga. Full-Stack Developer, AI Automation. I build web apps and wire LLMs into the boring parts of work." />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> </p>
+<p>
+  <a href="https://github.com/Sidharthmonga19/Sidharthmonga19/blob/HEAD/Sidharth_Resume_tech.pdf"><img src="https://img.shields.io/badge/DOWNLOAD_RESUME-B45309?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download resume" /></a>
+  <a href="mailto:sidharthmonga1@gmail.com"><img src="https://img.shields.io/badge/GET_IN_TOUCH-B45309?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch" /></a>
+  <!-- When your portfolio is live, add its link and move this line outside the comment:
+  <a href="YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-B45309?style=for-the-badge&logo=vercel&logoColor=white" alt="Live portfolio" /></a>
+  -->
+</p>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/BUY ME A JORDAN "> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="BUY ME A JORDAN " /></a></p><br><br>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sidharthmonga19&show_icons=true&locale=en&layout=compact" alt="sidharthmonga19" /></p>
+### `> whoami --brief`
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sidharthmonga19&show_icons=true&locale=en" alt="sidharthmonga19" /></p>
+Computer science student in India. I work on full-stack web apps and AI automation.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sidharthmonga19&" alt="sidharthmonga19" /></p>
+| | |
+|:--|:--|
+| **`education`** | B.E. CSE, Chitkara University (2023 – 2027) · CGPA 8.16/10 |
+| **`learning`** | Java · Spring · DSA |
+| **`open to`** | Internships in full-stack, backend and AI automation |
+| **`ask me about`** | Frontend |
+| **`fun fact`** | Certified novelholic. "One more chapter" is my longest-running process. |
+
+### `> ls ./skills`
+
+<p align="center">
+  <img src="./skills.svg" width="100%" alt="Languages: Python, Java, JavaScript, TypeScript, C, C++, Swift. Frontend: React, Next.js, Tailwind, HTML, CSS, Bootstrap, Flutter. Backend: Node.js, Express, Spring Boot. Databases: PostgreSQL, MySQL, MongoDB, Oracle. Cloud: AWS, Azure, Docker, Kubernetes, Vercel. Tools: Git, GitHub, Postman, Linux, Arduino." />
+</p>
+
+| | |
+|:--|:--|
+| **`ai & automation`** | Generative AI · LLM integration · Prompt engineering · Claude API · Workflow automation |
+| **`also`** | SQL · REST APIs · OOP · DSA · DBMS · SDLC · Networking |
+
+### `> git log --experience`
+
+**AI Automation Engineer Intern** @ Fifthgen Tech Solution LLP · `Jun 2026 – Dec 2026`
+- Built AI-powered applications and workflow automation
+- Connected LLMs, REST APIs and databases to business workflows
+
+**Software Engineering Intern** @ Cashify · `Jan 2025 – Aug 2025`
+- Worked on frontend and backend features for production applications
+- Helped build and integrate REST APIs, then tested, debugged and tuned performance
+
+### `> ls ./projects`
+
+| | |
+|:--|:--|
+| **[AI-Powered Data Management Platform](https://github.com/Sidharthmonga19/Ai-based-dashboard)** | Search, analyse and edit CSV data by chatting with it. *Claude API · React · MongoDB · REST APIs · Vercel* |
+| **[EliteKicks](https://github.com/Sidharthmonga19/EliteKicks19)** | Currently working on it |
+
+### `> cat community.txt`
+
+- **Web Team Lead**, Google Developer Student Club
+- **Web Development Member**, ACM Student Chapter
+- **Open Source Contributor**, GirlScript Summer of Code 2023
+
+<details>
+<summary><b>Certifications</b></summary>
+<br />
+
+- [Applied Data Science with SQL, R, and Python](https://coursera.org/share/a437485fae9f700d8fcdfe35948245dd), John Wiley & Sons
+- [Pointers, Arrays, and Recursion](https://coursera.org/share/114677ec0f4309feb43164f5347fd6ab), Duke University
+- [The Bits and Bytes of Computer Networking](https://coursera.org/share/88d8777be7dfada5f353509b35920683), Google
+- [Software Processes and Agile Practices](https://coursera.org/share/a347fd822cf4210fc1770fed485a48b0), University of Alberta
+
+</details>
+
+---
+
+<p>
+  <a href="https://github.com/Sidharthmonga19"><img src="https://img.shields.io/badge/GitHub-B45309?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/sidharth-monga-b41751261/"><img src="https://img.shields.io/badge/LinkedIn-B45309?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://www.leetcode.com/siddharth_monga"><img src="https://img.shields.io/badge/LeetCode-B45309?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="mailto:sidharthmonga1@gmail.com"><img src="https://img.shields.io/badge/Email-B45309?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
